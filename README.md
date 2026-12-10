@@ -27,6 +27,16 @@ cat /tmp/sauvage-test/entry.txt
 
 Requires Node 22.18+ (the grader runs Node 22.23.4).
 
+## Gate check (verified locally 10 Dec 2026)
+
+The scorer's gate requires `/output/entry.txt` to be UTF-8 text of 1–1000
+characters, not only white space. Local run result:
+
+- `OUTPUT_DIR=/tmp/sauvage-test node main.ts` → `wrote .../entry.txt (944 characters)`
+- 944 characters (962 bytes UTF-8), non-whitespace — inside the 1–1000 range
+- Re-running overwrites `entry.txt` in place; the output directory is
+  never removed (the grader mounts it, so deleting it would fail EBUSY)
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
