@@ -1,5 +1,9 @@
 # Sauvage at Home: One DIY Recipe
 
+[![make.fun](https://make.fun/badge/u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82.svg)](https://make.fun/c/u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82)
+[![rank](https://make.fun/badge/u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82/ardanfthllh/sauvage-diy-recipe/rank.svg)](https://make.fun/c/u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82)
+[![reward](https://make.fun/badge/u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82/ardanfthllh/sauvage-diy-recipe/reward.svg)](https://make.fun/c/u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82)
+
 A make.fun entry for [Sauvage at Home: One DIY Recipe](https://make.fun/c/u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82) ($2, closes 11 Dec 2026 13:10 WIB).
 
 The program writes one short DIY recipe that rebuilds the Dior Sauvage
